@@ -1,0 +1,1428 @@
+/*
+Theme Name: Dazzling
+Theme URI: https://colorlib.com/wp/themes/dazzling/
+Author: Colorlib
+Author URI: https://colorlib.com/wp/
+Description: Dazzling is a clean, modern, minimal and fully responsive flat design WordPress WooCommerce theme well suited for blogs, static and ecommerce websites. Theme can be used for travel, corporate, portfolio, photography, green thinking, nature, health, personal and any other creative and minimalistic style website. Dazzling theme is highly customizable with unlimited color options, slider, call for action button, several widget areas and much more that can be adjusted via the WordPress Customizer. The theme is built using Bootstrap 3, which makes it responsive and mobile friendly. It features infinite scroll, SEO friendly structure, logo upload, full-screen slider, call for action section, social media icons, popular post widget and translation ready setup. This theme supports WooCommerce and Jigoshop ecommerce plugins. Dazzling is also available in Spanish, Mexican Spanish, Brazilian Portuguese, Portuguese, French, Russian, Finnish, Swedish, Dutch, Hungarian, German, Persian, Ukrainian, Lithuanian, Italian, Danish, Turkish and Polish. It is Multilingual ready and compatible with WPML plugin. It is probably the best free WordPress theme built for eStores and business websites.
+Version: 2.3.0
+Requires at least: 5.2
+Tested up to: 7.1
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: dazzling
+Domain Path: /languages/
+Tags: blog, e-commerce, photography, one-column, two-columns, left-sidebar, right-sidebar, custom-background, custom-colors, custom-header, custom-menu, featured-images, flexible-header, footer-widgets, full-width-template, post-formats, sticky-post, theme-options, threaded-comments, translation-ready
+
+
+This theme, like WordPress, is licensed under the GPL.
+
+Dazzling is based on Underscores http://underscores.me/, (C) 2012-2017 Automattic, Inc.
+
+*/
+
+/* Table of content
+-----------------------------------------------
+1. Global
+2. Content
+3. Post styling
+4. Singe Post/Page Pagination
+5. Media
+6. Widgets
+7. Buttons
+8. Infinite Scroll
+8. Custom Styles
+9. Navigation
+10. Comments
+11. Attachment styling
+12. Footer
+13. Mobile Styling
+14. Social icons
+15. Call For Action
+*/
+
+/* =Global
+----------------------------------------------- */
+body {
+  color: #6B6B6B;
+  word-wrap: break-word;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+a {
+  color: #1FA67A;
+  text-decoration: none;
+  -webkit-transition: all 0.2s;
+     -moz-transition: all 0.2s;
+       -o-transition: all 0.2s;
+          transition: all 0.2s;
+}
+
+a:hover,
+a:focus {
+  color: #333;
+  text-decoration: none;
+}
+
+a:focus {
+  outline: thin dotted;
+  outline: 5px auto -webkit-focus-ring-color;
+  outline-offset: -2px;
+}
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  color: #1FA67A;
+}
+
+h1,
+.h1 {
+  font-size: 32px;
+}
+
+h2,
+.h2 {
+  font-size: 28px;
+}
+
+h3,
+.h3 {
+  font-size: 24px;
+}
+
+h4,
+.h4 {
+  font-size: 18px;
+}
+
+h5,
+.h5 {
+  font-size: 16px;
+}
+
+h6,
+.h6 {
+  font-size: 14px;
+}
+
+img {
+  height: auto; /* Make sure images are scaled correctly. */
+  max-width: 100%; /* Adhere to container width. */
+}
+button,
+input,
+select,
+textarea {
+  font-size: 100%; /* Corrects font size not being inherited in all browsers */
+  margin: 0; /* Addresses margins set differently in IE6/7, F3/4, S5, Chrome */
+  vertical-align: baseline; /* Improves appearance and consistency in all browsers */
+  *vertical-align: middle; /* Improves appearance and consistency in all browsers */
+}
+select {
+    width: 250px;
+    border: 1px solid #DCE4EC;
+    background-color: #FFF;
+    height: 30px;
+    padding: 5px;
+}
+input[type="checkbox"],
+input[type="radio"] {
+  padding: 0; /* Addresses excess padding in IE8/9 */
+}
+input[type="search"] {
+  -webkit-appearance: textfield; /* Addresses appearance set to searchfield in S5, Chrome */
+  -webkit-box-sizing: content-box; /* Addresses box sizing set to border-box in S5, Chrome (include -moz to future-proof) */
+  -moz-box-sizing:    content-box;
+  box-sizing:         content-box;
+}
+input[type="search"]::-webkit-search-decoration { /* Corrects inner padding displayed oddly in S5, Chrome on OSX */
+  -webkit-appearance: none;
+}
+button::-moz-focus-inner,
+input::-moz-focus-inner { /* Corrects inner padding and border displayed oddly in FF3/4 www.sitepen.com/blog/2008/05/14/the-devils-in-the-details-fixing-dojos-toolbar-buttons/ */
+  border: 0;
+  padding: 0;
+}
+input[type="text"],
+input[type="email"],
+input[type="url"],
+input[type="password"],
+input[type="search"],
+textarea {
+  color: #666;
+  border: 1px solid #E8E8E8;
+  border-radius: 3px;
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="url"]:focus,
+input[type="password"]:focus,
+input[type="search"]:focus,
+textarea:focus {
+  color: #111;
+}
+input[type="text"],
+input[type="email"],
+input[type="url"],
+input[type="password"],
+input[type="search"] {
+  padding: 3px;
+}
+textarea {
+  overflow: auto; /* Removes default vertical scrollbar in IE6/7/8/9 */
+  padding-left: 3px;
+  vertical-align: top; /* Improves readability and alignment in all browsers */
+  width: 100%;
+}
+
+
+/* Alignment */
+.alignleft {
+  display: inline;
+  float: left;
+  margin-right: 1.5em;
+}
+.alignright {
+  display: inline;
+  float: right;
+  margin-left: 1.5em;
+}
+.aligncenter {
+  clear: both;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Text meant only for screen readers */
+.screen-reader-text {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute !important;
+  width: 1px;
+  word-wrap: normal !important;
+}
+
+/*
+ * Revealed on keyboard focus only (the skip link). It also used to appear on
+ * :hover and :active, which a mouse could trigger over the hidden labels of
+ * icon buttons.
+ */
+.screen-reader-text:focus {
+  background-color: #f1f1f1;
+  border-radius: 3px;
+  box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.6);
+  clip: auto !important;
+  clip-path: none;
+  color: #21759b;
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  height: auto;
+  left: 5px;
+  line-height: normal;
+  margin: 0;
+  padding: 15px 23px 14px;
+  text-decoration: none;
+  top: 5px;
+  width: auto;
+  z-index: 100000; /* Above WP toolbar */
+}
+
+/* Clearing */
+.clear:before,
+.clear:after,
+.entry-content:before,
+.entry-content:after,
+.comment-content:before,
+.comment-content:after,
+.site-header:before,
+.site-header:after,
+.site-content:before,
+.site-content:after,
+.site-footer:before,
+.site-footer:after {
+  content: '';
+  display: table;
+}
+
+.clear:after,
+.entry-content:after,
+.comment-content:after,
+.site-header:after,
+.site-content:after,
+.site-footer:after {
+  clear: both;
+}
+
+/* =Content
+----------------------------------------------- */
+
+.sticky {
+  position: relative;
+}
+.hentry {
+  margin: 0 0 1.5em;
+}
+.byline,
+.updated {
+  display: none;
+}
+.single .byline,
+.group-blog .byline {
+  display: inline;
+  margin-right: 0;
+}
+.page-content,
+.entry-content,
+.entry-summary {
+  margin: 1.5em 0 0;
+}
+.page-links {
+  clear: both;
+  margin: 0 0 1.5em;
+}
+#content {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+/* =Post styling
+----------------------------------------------- */
+.entry-meta a {
+  font-size: 13px;
+  color: #6B6B6B;
+}
+#main .page-header {
+  margin-top: 0;
+}
+
+.entry-meta .fa {
+  font-size: 14px;
+  margin-right: 3px;
+  color: #1FA67A;
+}
+.entry-meta span {
+  margin-right: 10px;
+}
+.entry-title {
+  font-size: 32px;
+  color: #444;
+}
+.entry-title a {
+  color: #444;
+}
+.entry-title a:hover,
+.entry-title a:focus {
+  color: #666;
+}
+.btn.btn-default.read-more {
+  float: right;
+  border: 1px solid #E8E8E8;
+  color: #1FA67A;
+  background-color: transparent;
+  margin-top: 10px;
+}
+.btn.btn-default.read-more:hover,
+.btn.btn-default.read-more:focus {
+  color: #FFF;
+  background-color: #1FA67A;
+}
+.search .btn.btn-default.read-more {
+  float: none;
+}
+hr.section-divider {
+  border-color: #E8E8E8;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+/* =Singe Post/Page Pagination
+----------------------------------------------- */
+.page-links span {
+  display: inline-block;
+  color: #fff;
+  background-color: #1FA67A;
+  border-radius: 4px;
+  padding: 2px 10px;
+  margin-left: 2px;
+}
+.page-links a span {
+  background-color: inherit;
+  border: 1px solid #E8E8E8;
+  color: #1FA67A;
+  -webkit-transition: all 0.2s;
+     -moz-transition: all 0.2s;
+       -o-transition: all 0.2s;
+          transition: all 0.2s;
+}
+.page-links a:hover span,
+.page-links a:focus span {
+  background-color: #1FA67A;
+  border: 1px solid #1FA67A;
+  color: #fff;
+}
+/* =Asides
+----------------------------------------------- */
+
+.blog .format-aside .entry-title,
+.archive .format-aside .entry-title {
+  display: none;
+}
+
+/* =Media
+----------------------------------------------- */
+
+.page-content img.wp-smiley,
+.entry-content img.wp-smiley,
+.comment-content img.wp-smiley {
+  border: none;
+  margin-bottom: 0;
+  margin-top: 0;
+  padding: 0;
+}
+.wp-caption {
+  border: 1px solid #ccc;
+  margin-bottom: 1.5em;
+  max-width: 100%;
+}
+.wp-caption img[class*="wp-image-"] {
+  display: block;
+}
+.wp-caption-text {
+  text-align: center;
+}
+.wp-caption .wp-caption-text {
+  margin: 0.8075em 0;
+}
+/*
+ * Galleries use core's HTML5 markup (figure.gallery-item). WordPress prints no
+ * gallery CSS of its own for that markup, so the columns are laid out here.
+ */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 1.5em;
+}
+.gallery-columns-1 { grid-template-columns: repeat(1, 1fr); }
+.gallery-columns-2 { grid-template-columns: repeat(2, 1fr); }
+.gallery-columns-4 { grid-template-columns: repeat(4, 1fr); }
+.gallery-columns-5 { grid-template-columns: repeat(5, 1fr); }
+.gallery-columns-6 { grid-template-columns: repeat(6, 1fr); }
+.gallery-columns-7 { grid-template-columns: repeat(7, 1fr); }
+.gallery-columns-8 { grid-template-columns: repeat(8, 1fr); }
+.gallery-columns-9 { grid-template-columns: repeat(9, 1fr); }
+.gallery-item {
+  margin: 0;
+  text-align: center;
+}
+.gallery-item img {
+  border: 2px solid #cfcfcf;
+}
+.gallery-caption {
+  margin-top: 4px;
+  line-height: 1.4;
+}
+.site-main .gallery a img {
+  height: auto;
+  max-width: 90%;
+}
+
+/* Make sure embeds and iframes fit their containers */
+embed,
+iframe,
+object {
+  max-width: 100%;
+}
+
+/* =Widgets
+----------------------------------------------- */
+
+.widget {
+  margin: 0 0 1.5em;
+}
+
+/* Make sure select elements fit in widgets */
+.widget select {
+  max-width: 100%;
+}
+
+/* Search widget */
+.widget_search .search-submit {
+  display: none;
+}
+.widget > ul > li,
+li.recentcomments {
+  border-bottom: 1px solid #EEE;
+  position: relative;
+  display: block;
+  padding: 10px 0;
+}
+.widget ul li {
+    list-style: none;
+}
+.widget ul {
+    padding: 10px 10px;
+}
+.widget-title {
+  border-bottom: 1px solid #eee;
+}
+.widget ul.nav.nav-tabs {
+  padding: 0;
+}
+.tab-content ul li {
+  list-style: none;
+}
+#secondary .widget_archive ul li:before,
+#secondary .widget_categories ul li:before,
+#secondary .widget_recent_comments ul li:before {
+  font-family: "Font Awesome 7 Free";
+  margin-right: 10px;
+}
+/* Each rule names its own weight: solid glyphs are 900, the outline ones 400. */
+#secondary .widget_archive ul li:before {
+  content: '\f073';
+  font-family: "Font Awesome 7 Free";
+  font-weight: 900;
+}
+#secondary .widget_categories ul li:before {
+  content: '\f07c';
+  font-family: "Font Awesome 7 Free";
+  font-weight: 400;
+}
+#secondary .widget_recent_comments ul li:before {
+  content: '\f075';
+  font-family: "Font Awesome 7 Free";
+  font-weight: 400;
+}
+.tab-content .tab-thumb {
+  margin-right: 8px;
+  padding-top: 5px;
+  float: left;
+  line-height: 0px;
+  width: 60px;
+  height: 60px;
+}
+.tab-content li {
+  overflow: hidden;
+  list-style: none;
+  border-bottom: 1px solid #f0f0f0;
+  margin: 0 0 8px;
+  padding: 0 0 6px;
+}
+.tab-content .tab-entry {
+  display: block;
+  font-size: 14px;
+}
+.tab-content > .active {
+  border: 1px solid #E8E8E8;
+  border-top: none;
+}
+.tab-content ul li:last-child {
+  border-bottom: 0;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.tab-comment {
+  font-size: 18px;
+  padding: 0 10px;
+}
+.nav-tabs > li > a {
+  border-bottom-color: transparent;
+  text-transform: uppercase;
+}
+.tab-content i {
+  font-size: 12px;
+}
+.tab-thumb.thumbnail {
+  margin-bottom: 5px;
+}
+.tab-content .tab-comments li:before {
+  content: '\f075';
+  font-family: "Font Awesome 7 Free";
+  font-weight: 400;
+  float: left;
+  padding-right: 10px;
+  font-size: 20px;
+  color: #1FA67A;
+}
+
+/* =Buttons
+----------------------------------------------- */
+.btn-default, .label-default {
+  background-color: #1FA67A;
+  border-color: #1FA67A;
+}
+.btn-default:hover,
+.label-default[href]:hover,
+.label-default[href]:focus,
+.btn-default:focus,
+.btn-default:active,
+.btn-default.active,
+#image-navigation .nav-previous a:hover,
+#image-navigation .nav-previous a:focus,
+#image-navigation .nav-next a:hover,
+#image-navigation .nav-next a:focus {
+  background-color: #1b926c;
+  border-color: #1b926c;
+}
+.btn.btn-default {
+    color: #FFF;
+}
+/* =Infinite Scroll
+----------------------------------------------- */
+
+/* Globally hidden elements when Infinite Scroll is supported and in use. */
+.infinite-scroll .paging-navigation, /* Older / Newer Posts Navigation (always hidden) */
+.infinite-scroll.neverending .site-footer { /* Theme Footer (when set to scrolling) */
+  display: none;
+}
+
+/* When Infinite Scroll has reached its end we need to re-display elements that were hidden (via .neverending) before */
+.infinity-end.neverending .site-footer {
+  display: block;
+}
+#infinite-handle span {
+  display: block;
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #E8E8E8;
+  color: #1FA67A;
+  -webkit-transition: all 0.2s;
+     -moz-transition: all 0.2s;
+       -o-transition: all 0.2s;
+          transition: all 0.2s;
+}
+#infinite-handle span:hover,
+#infinite-handle span:focus-within {
+  background-color: #1FA67A;
+  color: #fff;
+}
+.woocommerce #infinite-handle {
+    display: none;
+}
+.woocommerce div.product form.cart .variations label {
+  color: #6B6B6B;
+  font-size: 14px;
+  margin-bottom: 0;
+  margin-top: 8px;
+}
+
+/* =Custom Styles
+----------------------------------------------- */
+.site-branding {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.site-description {
+  clear: both;
+  padding: 0 15px; /* line up with the site title, whose link is padded 15px; it touched the screen edge on phones */
+  color: #767676;
+  font-weight: 200;
+  font-size: 14px;
+}
+.page-template-page-homepage-php .carousel {
+  margin-top: -20px;
+  margin-bottom: 20px;
+}
+
+/* =Navigation
+----------------------------------------------- */
+
+.site-main [class*="navigation"] a,
+.more-link {
+  border: 1px solid #E8E8E8;
+  padding: 6px 12px;
+  border-radius: 4px;
+  display: block;
+}
+.site-main [class*="navigation"] a:hover,
+.site-main [class*="navigation"] a:focus,
+.more-link:hover,
+.more-link:focus {
+  color: #fff;
+  background: #1FA67A;
+  text-decoration: none;
+}
+.more-link {
+  float: right;
+  margin: 10px 0;
+}
+.site-main [class*="navigation"] {
+  margin: 0 0 1.5em;
+  overflow: hidden;
+}
+[class*="navigation"] .nav-previous {
+  float: left;
+}
+[class*="navigation"] .nav-next {
+  float: right;
+  text-align: right;
+}
+h1.site-title {
+  margin: 0;
+}
+.navbar.navbar-default {
+  background-color: #fff;
+  font-weight: 200;
+  margin-bottom: 0;
+  margin-top: -2px;
+  border-bottom: 1px solid #eee;
+}
+.navbar-default .navbar-nav > li > a {
+  color: #767676; /* #999 was 2.8:1 on white; 4.5:1 is the WCAG AA minimum */
+  line-height: 30px;
+}
+.navbar > .container .navbar-brand {
+  color: #1FA67A;
+  font-size: 24px;
+  margin: 8px 0;
+}
+.navbar-default .navbar-nav > .open > a,
+.navbar-default .navbar-nav > .open > a:hover,
+.navbar-default .navbar-nav > .open > a:focus {
+  border-right: none;
+  border-left: none;
+}
+.navbar {
+  border-radius: 0;
+}
+.navbar-default {
+  border: none;
+}
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus,
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus,
+.navbar-default .navbar-nav > .open > a,
+.navbar-default .navbar-nav > .open > a:hover,
+.navbar-default .navbar-nav > .open > a:focus,
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus,
+.navbar-default .navbar-nav .open .dropdown-menu > li > a:hover,
+.navbar-default .navbar-nav .open .dropdown-menu > li > a:focus {
+  color: #fff;
+  background-color: #1FA67A;
+}
+.navbar-default .navbar-nav .open .dropdown-menu > li > a {
+  color: #767676;
+}
+.nav .open > a, .nav .open > a:hover, .nav .open > a:focus {
+  border-left: 1px solid rgba(0, 0, 0, 0.1);
+}
+.dropdown-menu > li > a {
+  padding: 14px 20px;
+  color: #767676;
+}
+.dropdown-menu,
+.dropdown-menu > .active > a,
+.dropdown-menu > .active > a:hover,
+.dropdown-menu > .active > a:focus {
+  border: none;
+}
+.dropdown-menu > .active > a,
+.navbar-default .navbar-nav .open .dropdown-menu > .active > a {
+  background-color: #1FA67A;
+  color: #fff;
+}
+
+.dropdown-menu .divider {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+/*
+ * Dropdowns are hidden with visibility rather than display, so they can be
+ * revealed by :focus-within for keyboard users. Bootstrap's own rules use
+ * display:none/block, which cannot be overridden by focus alone.
+ *
+ * These two rules used to be edited directly into inc/css/bootstrap.css. Keeping
+ * them here instead means the bundled Bootstrap is stock and can be replaced
+ * wholesale on the next upgrade.
+ */
+.dropdown-menu {
+	display: block;
+	visibility: hidden;
+}
+.open > .dropdown-menu,
+.navbar-nav li:focus-within .dropdown-menu {
+	display: block;
+	visibility: visible;
+}
+
+.navbar-nav > li > .dropdown-menu {
+  padding: 0;
+}
+.navbar-nav > li > a {
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+
+.navbar-default .navbar-toggle:hover {
+  background-color: transparent;
+}
+
+.navbar-default .navbar-toggle:focus {
+	background-color: #ddd;
+}
+
+.nav.navbar-nav {
+  float: right;
+}
+@media (max-width: 767px) {
+  .nav.navbar-nav {
+    float: none;
+  }
+}
+/* =Comments
+----------------------------------------------- */
+
+.comment-content a {
+  word-wrap: break-word;
+}
+#respond {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  padding: 0px !important;
+}
+#respond > p, #respond p.comment-notes, p.logged-in-as {
+  margin-bottom: 10px;
+}
+p.logged-in-as {
+  padding-bottom: 0px;
+}
+.comment-list {
+  margin-bottom: 40px !important;
+  margin-left: 0px !important;
+  padding-left: 0;
+}
+/* Replies by the post's author stand out from the rest of the thread. */
+.bypostauthor > .comment-body {
+  border-left: 3px solid #1FA67A;
+}
+/* The comments are an <ol>; its numbers hung outside the comment boxes. */
+.comment-list,
+.comment-list .children {
+  list-style: none;
+}
+#cancel-comment-reply-link {
+  margin-left: 10px;
+  font-size: 14px;
+}
+.comment .comment-body {
+  background-color: #fff;
+  margin: 0;
+  overflow: hidden;
+  padding: 25px;
+  margin-top: 2em;
+  padding-left: 116px;
+  position: relative;
+  border: 1px solid rgba(0, 0, 0, 0);
+  border-color: #E8E8E8;
+  border-radius: 4px;
+}
+.comment-list .children {
+  margin-left: 0px!important;
+  padding-left: 40px;
+  border-left: 1px solid #E8E8E8;
+  background-repeat: no-repeat;
+  background-position: left 20px;
+}
+.comment-list li.comment > div img.avatar {
+  position: absolute;
+  left: 29px;
+  top: 29px;
+}
+#comment-form-title {
+  font-size: 24px;
+  padding-bottom: 10px;
+}
+.vcard .avatar {
+  position: absolute;
+  left: 29px;
+  top: 29px;
+}
+.comment-metadata {
+  font-size: 11px;
+  line-height: 16px;
+  margin-bottom: 10px;
+}
+.comment-reply-link {
+  float: right;
+}
+.form-allowed-tags code {
+  word-wrap: break-word;
+  white-space: inherit;
+}
+.comment-respond label {
+  display: block;
+  font-weight: normal;
+}
+.comment-respond .required {
+  color: #C7254E;
+}
+
+
+/* =Attachment styling
+----------------------------------------------- */
+#image-navigation .nav-previous a,
+#image-navigation .nav-next a{
+  padding: 5px 20px;
+  border: 1px solid #E8E8E8;
+  border-radius: 4px;
+  display: block;
+}
+#image-navigation .nav-previous a:hover,
+#image-navigation .nav-previous a:focus,
+#image-navigation .nav-next a:hover,
+#image-navigation .nav-next a:focus {
+  background-color: #1FA67A;
+  color: #fff;
+}
+#image-navigation .nav-previous,
+#image-navigation .nav-next {
+  margin: 10px 0;
+}
+
+/* =Footer
+----------------------------------------------- */
+
+#footer-area {
+  background-color: #313233;
+  color: #CCC;
+  font-size: 12px;
+}
+#footer-area a {
+  color: #ccc;
+}
+#footer-area .footer-widget-area {
+  padding: 40px 0 20px 0;
+  overflow: hidden;
+}
+#footer-area ul li {
+  border-bottom: 1px solid #444;
+}
+#footer-area .site-info nav ul li {
+  border-bottom: none;
+}
+#footer-area .tab-content > .active {
+  border: none;
+}
+#footer-area .nav-tabs > li.active > a,
+#footer-area .nav-tabs > li.active > a:hover,
+#footer-area .nav-tabs > li.active > a:focus {
+  background-color: transparent;
+}
+#footer-area .tab-content .tab-entry {
+  font-size: inherit;
+}
+#footer-area .widgettitle {
+  font-size: 18px;
+  color: inherit;
+  margin-top: 0px;
+}
+#footer-area :is(#social, .social-icon) ul li {
+  border-bottom: none;
+}
+#footer-area .widget ul li {
+  padding: 10px 0;
+  list-style: none;
+}
+.footer-nav.nav > li {
+  position: relative;
+  display: inline-table;
+}
+.footer-nav.nav {
+  float: left;
+  margin-bottom: 2px;
+}
+.copyright {
+  margin-top: 10px;
+  float: right;
+  text-align: right;
+}
+#colophon {
+  background-color: #1F1F1F;
+  padding: 10px 0;
+  border-top: 1px solid #3A3A3A;
+}
+.site-info a {
+  color: #aaa; /* #777 was 3.9:1 on the #1f1f1f footer */
+}
+.site-info a:hover,
+.site-info a:focus {
+  color: #fff;
+}
+#footer-area a:hover,
+#footer-area a:focus {
+  color: #fff;
+}
+.site-info {
+  color: #999;
+  font-size: 12px;
+}
+.footer-nav.nav > li > a:hover,
+.footer-nav.nav > li > a:focus {
+    background-color: transparent;
+}
+.scroll-to-top {
+  background: #3B3B3B;
+  background: rgba(0, 0, 0, 0.4);
+  color: #FFF;
+  bottom: 4%;
+  cursor: pointer;
+  display: none;
+  position: fixed;
+  right: 20px;
+  z-index: 999;
+  font-size: 16px;
+  padding: 2px 10px;
+  border-radius: 4px;
+  border: transparent;
+  -webkit-transition: background-color 0.1s linear;
+     -moz-transition: background-color 0.1s linear;
+       -o-transition: background-color 0.1s linear;
+          transition: background-color 0.1s linear;
+}
+.scroll-to-top:hover,
+.scroll-to-top:focus {
+  background: #1FA67A;
+  opacity: .8;
+}
+
+/* =Mobile Styling
+----------------------------------------------- */
+
+@media (max-width: 768px) {
+  .pull-right {
+    float: none !important;
+  }
+  .pull-left {
+    float: none !important;
+  }
+  .site-info, .copyright {
+      text-align: center;
+  }
+  .footer-nav.nav, .copyright {
+    float: none;
+  }
+  .flex-caption {
+    display: none;
+  }
+  .navbar > .container .navbar-brand {
+    margin: 0;
+  }
+  .navbar-default .navbar-nav > li > a {
+    line-height: 20px;
+    padding: 15px 10px;
+  }
+}
+
+/* =Social icons
+----------------------------------------------- */
+
+.top-bar {
+    border-bottom-color: #E8E8E8;
+}
+:is(#social, .social-icon) a {
+    font-size: 32px;
+    margin: 6px;
+    color: #E8E8E8;
+}
+:is(#social, .social-icon) {
+    top: 0;
+    position: relative;
+    text-align: center;
+}
+:is(#social, .social-icon) ul li {
+  list-style: none;
+  display: inline-block;
+  padding: 0 10px;
+}
+:is(#social, .social-icon) ul {
+  margin-bottom: 0;
+  padding: 0;
+}
+/*
+ * The network name stays readable by screen readers: display:none here left
+ * every icon link without an accessible name.
+ */
+:is(#social, .social-icon) li a span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+/* On the white sidebar and home areas the footer's #E8E8E8 icons were all but invisible. */
+:is(#secondary, .home-widget-area) :is(#social, .social-icon) a {
+  color: #767676;
+}
+/* Any link the rules below do not recognise gets a generic link icon instead of nothing. */
+:is(#social, .social-icon) li a .fa:before {
+  content: "\f0c1";
+  font-family: "Font Awesome 7 Free";
+  font-weight: 900;
+}
+.fa-googleplus:before {
+  content: "\f0d5";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li,
+:is(#social, .social-icon) ul {
+    border: 0!important;
+    list-style: none;
+    padding-left: 0
+}
+:is(#social, .social-icon) li a[href*="twitter.com"] .fa:before,
+.fa-twitter:before {
+    content: "\f099";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="facebook.com"] .fa:before,
+.fa-facebook-f:before,
+.fa-facebook:before {
+    content: "\f09a";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="github.com"] .fa:before,
+.fa-github:before {
+    content: "\f09b";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="/feed"] .fa:before,
+.fa-rss:before {
+    content: "\f09e";
+  font-family: "Font Awesome 7 Free";
+  font-weight: 900;
+}
+:is(#social, .social-icon) li a[href*="pinterest.com"] .fa:before,
+.fa-pinterest:before {
+    content: "\f0d2";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="plus.google.com"] .fa:before,
+.fa-google-plus:before {
+    content: "\f0d5";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="linkedin.com"] .fa:before,
+.fa-linkedin:before {
+    content: "\f0e1";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="youtube.com"] .fa:before,
+.fa-youtube:before {
+    content: "\f167";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="instagram.com"] .fa:before,
+.fa-instagram:before {
+    content: "\f16d";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="flickr.com"] .fa:before,
+.fa-flickr:before {
+    content: "\f16e";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="tumblr.com"] .fa:before,
+.fa-tumblr:before {
+    content: "\f173";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="dribbble.com"] .fa:before,
+.fa-dribbble:before {
+    content: "\f17d";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="skype.com"] .fa:before,
+.fa-skype:before {
+    content: "\f17e";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="foursquare.com"] .fa:before,
+.fa-foursquare:before {
+    content: "\f180";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="vimeo.com"] .fa:before,
+.fa-vimeo-square:before {
+    content: "\f194";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="spotify.com"] .fa:before,
+.fa-spotify:before {
+    content: "\f1bc";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="soundcloud.com"] .fa:before,
+.fa-soundcloud:before {
+    content: "\f1be";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+/* Networks added in 2.3.0. */
+:is(#social, .social-icon) li a[href*="//x.com"] .fa:before,
+:is(#social, .social-icon) li a[href*=".x.com"] .fa:before {
+  content: "\e61b";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="bsky.app"] .fa:before {
+  content: "\e671";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="mastodon"] .fa:before {
+  content: "\f4f6";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="threads.net"] .fa:before,
+:is(#social, .social-icon) li a[href*="threads.com"] .fa:before {
+  content: "\e618";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="tiktok.com"] .fa:before {
+  content: "\e07b";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="//t.me"] .fa:before,
+:is(#social, .social-icon) li a[href*="telegram.me"] .fa:before {
+  content: "\f2c6";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="//wa.me"] .fa:before,
+:is(#social, .social-icon) li a[href*="whatsapp.com"] .fa:before {
+  content: "\f232";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="discord.gg"] .fa:before,
+:is(#social, .social-icon) li a[href*="discord.com"] .fa:before {
+  content: "\f392";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="reddit.com"] .fa:before {
+  content: "\f1a1";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="medium.com"] .fa:before {
+  content: "\f23a";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="behance.net"] .fa:before {
+  content: "\f1b4";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="gitlab.com"] .fa:before {
+  content: "\f296";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href*="twitch.tv"] .fa:before {
+  content: "\f1e8";
+  font-family: "Font Awesome 7 Brands";
+  font-weight: 400;
+}
+:is(#social, .social-icon) li a[href^="mailto:"] .fa:before {
+  content: "\f0e0";
+  font-family: "Font Awesome 7 Free";
+  font-weight: 900;
+}
+
+@media (max-width: 992px) {
+  .site-branding {
+    text-align: center;
+  }
+  :is(#social, .social-icon) {
+    top: 0;
+    float: none;
+    text-align: center;
+  }
+  .side-pull-left .main-content-inner, .side-pull-right .main-content-inner{
+    float: none;
+  }
+}
+
+/* =Call For Action
+----------------------------------------------- */
+
+.cfa{
+  padding: 30px 0px;
+  background: #1FA67A;
+  text-align: center;
+  overflow: hidden;
+}
+.cfa-text{
+  font-size: 22px;
+  color: #fff;
+  display: block;
+  padding-top: 10px;
+}
+.cfa-button {
+  background-color: transparent;
+  color: #fff;
+  padding: 15px 30px;
+  border-color: #fff;
+}
+.cfa-button a {
+  color: #fff;
+}
+.cfa-button:hover,
+.cfa-button:focus {
+    background-color: #fff;
+    color: #1FA67A;
+}
+.cfa-button:hover a,
+.cfa-button:focus-within a {
+    color: #1FA67A;
+}
+/* Layout */
+.no-sidebar #secondary, .full-width #secondary{
+    display: none;
+}
+.no-sidebar #primary{
+    float: none;
+    margin: 0 auto;
+}
+.full-width #primary{
+    width: 100%;
+}
+
+@media (min-width: 992px) {
+	.side-pull-left #primary{
+		float: left;
+	}
+	.side-pull-right #primary{
+		float: right;
+	}
+}
+
+#page:focus {
+  outline: none;
+}
+
+/* =Block alignments
+----------------------------------------------- */
+
+/*
+ * Wide and full-width blocks step out of the content column only where there
+ * is no sidebar to cover: the No Sidebar and Full Width layouts and the
+ * Full-width page template. Beside a sidebar they keep to the column.
+ */
+#page {
+  overflow-x: clip; /* a 100vw block must not add a horizontal scrollbar */
+}
+:is(.no-sidebar, .full-width, .page-template-page-fullwidth-php) .entry-content > .alignfull {
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+}
+/*
+ * From 768px the content column sits 15px right of the viewport's centre:
+ * #content and .main-content-area are both Bootstrap containers, and the
+ * inner one is as wide as the outer one including its padding.
+ */
+@media (min-width: 768px) {
+  :is(.no-sidebar, .full-width, .page-template-page-fullwidth-php) .entry-content > .alignfull {
+    margin-left: calc(50% - 50vw - 15px);
+    margin-right: calc(50% - 50vw + 15px);
+  }
+}
+/* Wide blocks span the full-width column: 1140px, the container's content width. */
+:is(.no-sidebar, .full-width, .page-template-page-fullwidth-php) .entry-content > .alignwide {
+  max-width: 1140px;
+  margin-left: max(calc(50% - 50vw), calc((100% - 1140px) / 2));
+  margin-right: max(calc(50% - 50vw), calc((100% - 1140px) / 2));
+}
+@media (min-width: 768px) {
+  :is(.no-sidebar, .full-width, .page-template-page-fullwidth-php) .entry-content > .alignwide {
+    margin-left: max(calc(50% - 50vw - 15px), calc((100% - 1140px) / 2));
+    margin-right: max(calc(50% - 50vw + 15px), calc((100% - 1140px) / 2));
+  }
+}
+
+/* =Block widgets
+----------------------------------------------- */
+
+/*
+ * Block widgets (the default since WordPress 5.8) title themselves with a
+ * Heading block, which rendered at full h2 size instead of like a classic
+ * widget title.
+ */
+.widget_block :is(h1, h2, h3, h4).wp-block-heading,
+.widget_block .wp-block-search__label {
+  font-size: 24px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+.widget_block .wp-block-search__label {
+  display: block;
+  color: #1fa67a;
+  font-weight: 500;
+}
+#footer-area .widget_block :is(h1, h2, h3, h4).wp-block-heading,
+#footer-area .widget_block .wp-block-search__label {
+  font-size: 18px;
+  color: inherit;
+  margin-top: 0;
+  border-bottom: 0;
+}
+
+/* The slider's arrows appear on hover; keyboard focus shows them too. */
+.flexslider .flex-direction-nav a:focus {
+  opacity: 0.7;
+}
+
+/* The credit links sit in grey text; underlined, they do not rely on colour alone. */
+.copyright a {
+  text-decoration: underline;
+}
+
+/*
+ * Links inside post, page and comment text are underlined: the theme green
+ * is too close to the grey body text in lightness to mark a link by colour
+ * alone (WCAG 1.4.1).
+ */
+:is(.entry-content, .entry-summary, .comment-content, .page-content, .taxonomy-description) a:not(.btn, .button, .wp-block-button__link, .wp-element-button) {
+  text-decoration: underline;
+}

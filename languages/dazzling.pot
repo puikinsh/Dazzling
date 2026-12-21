@@ -1,0 +1,1275 @@
+# Copyright (C) 2026 Colorlib
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dazzling 2.3.0\n"
+"Report-Msgid-Bugs-To: https://www.colorlib.com/\n"
+"Last-Translator: Colorlib <office@colorlib.com>\n"
+"Language-Team: Colorlib <office@colorlib.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-01T13:35:05+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: dazzling\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Dazzling"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/themes/dazzling/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Dazzling is a clean, modern, minimal and fully responsive flat design WordPress WooCommerce theme well suited for blogs, static and ecommerce websites. Theme can be used for travel, corporate, portfolio, photography, green thinking, nature, health, personal and any other creative and minimalistic style website. Dazzling theme is highly customizable with unlimited color options, slider, call for action button, several widget areas and much more that can be adjusted via the WordPress Customizer. The theme is built using Bootstrap 3, which makes it responsive and mobile friendly. It features infinite scroll, SEO friendly structure, logo upload, full-screen slider, call for action section, social media icons, popular post widget and translation ready setup. This theme supports WooCommerce and Jigoshop ecommerce plugins. Dazzling is also available in Spanish, Mexican Spanish, Brazilian Portuguese, Portuguese, French, Russian, Finnish, Swedish, Dutch, Hungarian, German, Persian, Ukrainian, Lithuanian, Italian, Danish, Turkish and Polish. It is Multilingual ready and compatible with WPML plugin. It is probably the best free WordPress theme built for eStores and business websites."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Colorlib"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/"
+msgstr ""
+
+#: 404.php:14
+msgid "Oops! That page can&rsquo;t be found."
+msgstr ""
+
+#: 404.php:18
+msgid "It looks like nothing was found at this location. Maybe try one of the links below or a search?"
+msgstr ""
+
+#: 404.php:26
+msgid "Most Used Categories"
+msgstr ""
+
+#. translators: %1$s: smiley
+#: 404.php:45
+#, php-format
+msgid "Try looking in the monthly archives. %1$s"
+msgstr ""
+
+#. translators: %s: author name
+#: archive.php:27
+#, php-format
+msgid "Author: %s"
+msgstr ""
+
+#. translators: %s: date
+#: archive.php:31
+#, php-format
+msgid "Day: %s"
+msgstr ""
+
+#. translators: %s: month and year
+#: archive.php:35
+#, php-format
+msgid "Month: %s"
+msgstr ""
+
+#. translators: %s: month and year
+#: archive.php:35
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr ""
+
+#. translators: %s: year
+#: archive.php:39
+#, php-format
+msgid "Year: %s"
+msgstr ""
+
+#. translators: %s: year
+#: archive.php:39
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: archive.php:42
+msgid "Asides"
+msgstr ""
+
+#: archive.php:45
+msgid "Galleries"
+msgstr ""
+
+#: archive.php:48
+msgid "Images"
+msgstr ""
+
+#: archive.php:51
+msgid "Videos"
+msgstr ""
+
+#: archive.php:54
+msgid "Quotes"
+msgstr ""
+
+#: archive.php:57
+msgid "Links"
+msgstr ""
+
+#: archive.php:60
+msgid "Statuses"
+msgstr ""
+
+#: archive.php:63
+msgid "Audios"
+msgstr ""
+
+#: archive.php:66
+msgid "Chats"
+msgstr ""
+
+#: archive.php:73
+#: sidebar.php:17
+msgid "Archives"
+msgstr ""
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:29
+#, php-format
+msgctxt "comments title"
+msgid "One thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:39
+#: comments.php:64
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:40
+#: comments.php:65
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: comments.php:41
+#: comments.php:66
+msgid "Newer Comments &rarr;"
+msgstr ""
+
+#: comments.php:76
+msgid "Comments are closed."
+msgstr ""
+
+#: content-none.php:13
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: %1$s: link to the new post screen
+#: content-none.php:24
+#, php-format
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: content-none.php:34
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: content-none.php:39
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: content-page.php:19
+#: content-single.php:24
+#: content.php:59
+#: image.php:86
+msgid "Pages:"
+msgstr ""
+
+#: content-page.php:31
+#: content-single.php:54
+#: content.php:28
+#: inc/template-tags.php:86
+#: inc/template-tags.php:119
+msgid "Edit"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: content-single.php:38
+#: content-single.php:41
+#: content.php:20
+msgid ", "
+msgstr ""
+
+#: content-single.php:51
+msgid "permalink"
+msgstr ""
+
+#: content.php:15
+msgid "Leave a comment"
+msgstr ""
+
+#: content.php:15
+msgid "1 Comment"
+msgstr ""
+
+#: content.php:15
+msgid "% Comments"
+msgstr ""
+
+#: content.php:37
+#: content.php:52
+msgid "Continue reading"
+msgstr ""
+
+#: footer.php:26
+#: inc/customizer.php:376
+msgid "Footer"
+msgstr ""
+
+#: footer.php:34
+msgid "Back to top"
+msgstr ""
+
+#: functions.php:72
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:73
+#: inc/extras.php:243
+msgid "Footer Links"
+msgstr ""
+
+#: functions.php:126
+#: sidebar.php:8
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php:137
+msgid "Homepage Widget 1"
+msgstr ""
+
+#: functions.php:138
+#: functions.php:150
+#: functions.php:162
+msgid "Displays on the Home Page"
+msgstr ""
+
+#: functions.php:149
+msgid "Homepage Widget 2"
+msgstr ""
+
+#: functions.php:161
+msgid "Homepage Widget 3"
+msgstr ""
+
+#: functions.php:173
+msgid "Footer Widget 1"
+msgstr ""
+
+#: functions.php:174
+#: functions.php:186
+#: functions.php:198
+msgid "Used for footer widget area"
+msgstr ""
+
+#: functions.php:185
+msgid "Footer Widget 2"
+msgstr ""
+
+#: functions.php:197
+msgid "Footer Widget 3"
+msgstr ""
+
+#: functions.php:304
+msgid "Previous slide"
+msgstr ""
+
+#: functions.php:305
+msgid "Next slide"
+msgstr ""
+
+#: functions.php:373
+msgctxt "nav menu location"
+msgid "Social Menu"
+msgstr ""
+
+#: functions.php:385
+msgid "Right Sidebar"
+msgstr ""
+
+#: functions.php:386
+msgid "Left Sidebar"
+msgstr ""
+
+#: functions.php:387
+msgid "No Sidebar"
+msgstr ""
+
+#: functions.php:388
+msgid "Full Width"
+msgstr ""
+
+#: functions.php:430
+msgid "Normal"
+msgstr ""
+
+#: functions.php:431
+msgid "Bold"
+msgstr ""
+
+#: header.php:25
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:29
+msgid "Primary"
+msgstr ""
+
+#: header.php:33
+msgid "Toggle navigation"
+msgstr ""
+
+#: image.php:27
+msgid "<i class=\"fa fa-chevron-left\"></i> Previous"
+msgstr ""
+
+#: image.php:28
+msgid "Next <i class=\"fa fa-chevron-right\"></i>"
+msgstr ""
+
+#: inc/class-dazzling-bootstrap-navwalker.php:219
+msgid "Add a menu"
+msgstr ""
+
+#: inc/class-dazzling-important-links.php:28
+msgid "Dazzling Documentation"
+msgstr ""
+
+#: inc/class-dazzling-important-links.php:30
+msgid "The best way to contact us with support questions and bug reports is via"
+msgstr ""
+
+#: inc/class-dazzling-important-links.php:31
+msgid "Colorlib support forum"
+msgstr ""
+
+#: inc/class-dazzling-important-links.php:33
+msgid "If you like this theme, I'd appreciate any of the following:"
+msgstr ""
+
+#: inc/class-dazzling-important-links.php:35
+msgid "Rate this Theme"
+msgstr ""
+
+#: inc/class-dazzling-important-links.php:36
+msgid "Like on Facebook"
+msgstr ""
+
+#: inc/class-dazzling-important-links.php:37
+msgid "Follow on Twitter"
+msgstr ""
+
+#: inc/customizer.php:81
+msgid "Default used if no color is selected"
+msgstr ""
+
+#: inc/customizer.php:88
+msgid "Dazzling Options"
+msgstr ""
+
+#: inc/customizer.php:97
+msgid "Slider options"
+msgstr ""
+
+#: inc/customizer.php:98
+msgid "A full-width slider of posts with a featured image, at the top of the front page."
+msgstr ""
+
+#: inc/customizer.php:114
+msgid "Check if you want to enable slider"
+msgstr ""
+
+#: inc/customizer.php:138
+msgid "Slider Category"
+msgstr ""
+
+#: inc/customizer.php:141
+msgid "Select a category for the featured post slider"
+msgstr ""
+
+#: inc/customizer.php:142
+msgid "All categories (latest posts)"
+msgstr ""
+
+#: inc/customizer.php:158
+msgid "Number of slide items"
+msgstr ""
+
+#: inc/customizer.php:160
+msgid "Enter the number of slide items"
+msgstr ""
+
+#: inc/customizer.php:175
+msgid "Layout options"
+msgstr ""
+
+#: inc/customizer.php:191
+msgid "Website Layout Options"
+msgstr ""
+
+#: inc/customizer.php:194
+msgid "Choose between different layout options to be used as default"
+msgstr ""
+
+#: inc/customizer.php:198
+msgid "Element Color"
+msgstr ""
+
+#: inc/customizer.php:198
+msgid "Buttons, the active menu item, slider captions and post navigation."
+msgstr ""
+
+#: inc/customizer.php:199
+msgid "Element color on hover"
+msgstr ""
+
+#: inc/customizer.php:205
+msgid "Action Button"
+msgstr ""
+
+#: inc/customizer.php:206
+msgid "A band with a line of text and a button, shown on the front page when the text is filled in."
+msgstr ""
+
+#: inc/customizer.php:222
+msgid "Call For Action Text"
+msgstr ""
+
+#: inc/customizer.php:223
+msgid "Enter the text for call for action section"
+msgstr ""
+
+#: inc/customizer.php:239
+msgid "Call For Action Button Title"
+msgstr ""
+
+#: inc/customizer.php:241
+msgid "Enter the title for Call For Action button"
+msgstr ""
+
+#: inc/customizer.php:256
+msgid "Call For Action Button Link"
+msgstr ""
+
+#: inc/customizer.php:258
+msgid "Enter the link for Call For Action button"
+msgstr ""
+
+#: inc/customizer.php:262
+msgid "Call For Action Text Color"
+msgstr ""
+
+#: inc/customizer.php:263
+msgid "Call For Action Background Color"
+msgstr ""
+
+#: inc/customizer.php:264
+msgid "Call For Action Button Border Color"
+msgstr ""
+
+#: inc/customizer.php:265
+msgid "Call For Action Button Text Color"
+msgstr ""
+
+#: inc/customizer.php:271
+msgid "Typography"
+msgstr ""
+
+#: inc/customizer.php:295
+msgid "Main Body Text"
+msgstr ""
+
+#: inc/customizer.php:296
+msgid "Font size of post and page content."
+msgstr ""
+
+#: inc/customizer.php:313
+msgid "Main Body Font"
+msgstr ""
+
+#: inc/customizer.php:330
+msgid "Main Body Font Weight"
+msgstr ""
+
+#: inc/customizer.php:349
+msgid "Main Body Text Color"
+msgstr ""
+
+#: inc/customizer.php:354
+msgid "Heading Color"
+msgstr ""
+
+#: inc/customizer.php:354
+msgid "Color for all headings (h1-h6)"
+msgstr ""
+
+#: inc/customizer.php:355
+msgid "Link Color"
+msgstr ""
+
+#: inc/customizer.php:356
+msgid "Link:hover Color"
+msgstr ""
+
+#: inc/customizer.php:362
+msgid "Header"
+msgstr ""
+
+#: inc/customizer.php:367
+msgid "Top nav background color"
+msgstr ""
+
+#: inc/customizer.php:368
+msgid "Top nav item color"
+msgstr ""
+
+#: inc/customizer.php:368
+msgid "Link color"
+msgstr ""
+
+#: inc/customizer.php:369
+msgid "Top nav dropdown background color"
+msgstr ""
+
+#: inc/customizer.php:369
+msgid "Background of the dropdown menus."
+msgstr ""
+
+#: inc/customizer.php:370
+msgid "Top nav dropdown item color"
+msgstr ""
+
+#: inc/customizer.php:370
+msgid "Dropdown item color"
+msgstr ""
+
+#: inc/customizer.php:381
+msgid "Footer widget area background color"
+msgstr ""
+
+#: inc/customizer.php:382
+msgid "Footer background color"
+msgstr ""
+
+#: inc/customizer.php:383
+msgid "Footer text color"
+msgstr ""
+
+#: inc/customizer.php:384
+msgid "Footer link color"
+msgstr ""
+
+#: inc/customizer.php:396
+msgid "Footer information"
+msgstr ""
+
+#: inc/customizer.php:397
+msgid "Copyright text in footer"
+msgstr ""
+
+#: inc/customizer.php:407
+msgid "Social"
+msgstr ""
+
+#: inc/customizer.php:408
+msgid "The icons are the links of the menu assigned to the Social Menu location, under Menus."
+msgstr ""
+
+#: inc/customizer.php:413
+msgid "Social icon color"
+msgstr ""
+
+#: inc/customizer.php:414
+msgid "Social Icon:hover Color"
+msgstr ""
+
+#: inc/customizer.php:426
+msgid "Footer Social Icons"
+msgstr ""
+
+#: inc/customizer.php:427
+msgid "Check to show social icons in footer"
+msgstr ""
+
+#: inc/customizer.php:443
+msgid "Support and Documentation"
+msgstr ""
+
+#: inc/customizer.php:651
+msgid "Moved from Dazzling Options > Other > Custom CSS"
+msgstr ""
+
+#: inc/extras.php:53
+msgid "Untitled"
+msgstr ""
+
+#: inc/extras.php:88
+msgid "This post is password protected. To view it please enter your password below:"
+msgstr ""
+
+#: inc/extras.php:89
+msgid "Password:"
+msgstr ""
+
+#: inc/extras.php:92
+msgid "Submit"
+msgstr ""
+
+#: inc/extras.php:187
+msgid "Social links"
+msgstr ""
+
+#. translators: %s: number of views.
+#: inc/extras.php:269
+#, php-format
+msgid "%s View"
+msgid_plural "%s Views"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: link to Colorlib, 2: link to WordPress.org
+#: inc/extras.php:432
+#, php-format
+msgid "Theme by %1$s Powered by %2$s"
+msgstr ""
+
+#: inc/metaboxes.php:16
+msgid "Select layout for this specific Page only ( Note: This setting only reflects if page Template is set as Default Template and Blog Type Templates.)"
+msgstr ""
+
+#: inc/metaboxes.php:22
+msgid "Select layout for this specific Post only"
+msgstr ""
+
+#: inc/template-tags.php:23
+msgid "Posts navigation"
+msgstr ""
+
+#: inc/template-tags.php:27
+msgid "<i class=\"fa fa-chevron-left\"></i> Older posts"
+msgstr ""
+
+#: inc/template-tags.php:31
+msgid "Newer posts <i class=\"fa fa-chevron-right\"></i>"
+msgstr ""
+
+#: inc/template-tags.php:56
+msgid "Post navigation"
+msgstr ""
+
+#: inc/template-tags.php:59
+msgctxt "Previous post link"
+msgid "<i class=\"fa fa-chevron-left\"></i> %title"
+msgstr ""
+
+#: inc/template-tags.php:60
+msgctxt "Next post link"
+msgid "%title <i class=\"fa fa-chevron-right\"></i>"
+msgstr ""
+
+#: inc/template-tags.php:86
+msgid "Pingback:"
+msgstr ""
+
+#. translators: %s: comment author link
+#: inc/template-tags.php:102
+#, php-format
+msgid "%s <span class=\"says\">says:</span>"
+msgstr ""
+
+#. translators: 1: date, 2: time
+#: inc/template-tags.php:115
+#, php-format
+msgctxt "1: date, 2: time"
+msgid "%1$s at %2$s"
+msgstr ""
+
+#: inc/template-tags.php:123
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:327
+#: inc/tgmpa/tgm-plugin-activation.php:78
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:328
+#: inc/tgmpa/tgm-plugin-activation.php:79
+msgid "Install Plugins"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/tgmpa/class-tgm-plugin-activation.php:330
+#: inc/tgmpa/tgm-plugin-activation.php:81
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/tgmpa/class-tgm-plugin-activation.php:332
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:333
+#: inc/tgmpa/tgm-plugin-activation.php:82
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgmpa/class-tgm-plugin-activation.php:334
+#: inc/tgmpa/tgm-plugin-activation.php:84
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgmpa/class-tgm-plugin-activation.php:340
+#: inc/tgmpa/tgm-plugin-activation.php:86
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgmpa/class-tgm-plugin-activation.php:346
+#: inc/tgmpa/tgm-plugin-activation.php:96
+#, php-format
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgmpa/class-tgm-plugin-activation.php:352
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgmpa/class-tgm-plugin-activation.php:358
+#: inc/tgmpa/tgm-plugin-activation.php:90
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgmpa/class-tgm-plugin-activation.php:364
+#: inc/tgmpa/tgm-plugin-activation.php:92
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:370
+#: inc/tgmpa/tgm-plugin-activation.php:99
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:375
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:380
+#: inc/tgmpa/tgm-plugin-activation.php:100
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:385
+#: inc/tgmpa/tgm-plugin-activation.php:101
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:386
+#: inc/tgmpa/class-tgm-plugin-activation.php:827
+#: inc/tgmpa/class-tgm-plugin-activation.php:2533
+#: inc/tgmpa/class-tgm-plugin-activation.php:3580
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:387
+#: inc/tgmpa/class-tgm-plugin-activation.php:3159
+#: inc/tgmpa/tgm-plugin-activation.php:102
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:388
+#: inc/tgmpa/class-tgm-plugin-activation.php:2952
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name.
+#: inc/tgmpa/class-tgm-plugin-activation.php:390
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgmpa/class-tgm-plugin-activation.php:392
+#, php-format
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr ""
+
+#. translators: 1: dashboard link.
+#: inc/tgmpa/class-tgm-plugin-activation.php:394
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:395
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:396
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:397
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:522
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:523
+msgid "Update Required"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:934
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:934
+#: inc/tgmpa/class-tgm-plugin-activation.php:937
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:937
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:1121
+#: inc/tgmpa/class-tgm-plugin-activation.php:2948
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#. translators: %s: version number
+#: inc/tgmpa/class-tgm-plugin-activation.php:1982
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2273
+msgid "Required"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2276
+msgid "Recommended"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2292
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2295
+msgid "External Source"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2298
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2315
+msgid "Not Installed"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2319
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2321
+msgid "Active"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2327
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2330
+msgid "Requires Update"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2333
+msgid "Update recommended"
+msgstr ""
+
+#. translators: 1: install status, 2: update status
+#: inc/tgmpa/class-tgm-plugin-activation.php:2342
+#, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: inc/tgmpa/class-tgm-plugin-activation.php:2388
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/tgmpa/class-tgm-plugin-activation.php:2392
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/tgmpa/class-tgm-plugin-activation.php:2396
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/tgmpa/class-tgm-plugin-activation.php:2400
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2482
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2490
+msgid "Installed version:"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2498
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2510
+msgid "Available version:"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2533
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2547
+msgid "Plugin"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2548
+msgid "Source"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2549
+msgid "Type"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2553
+msgid "Version"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2554
+msgid "Status"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgmpa/class-tgm-plugin-activation.php:2603
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgmpa/class-tgm-plugin-activation.php:2608
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgmpa/class-tgm-plugin-activation.php:2614
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2684
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2717
+msgid "Install"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2723
+msgid "Update"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2726
+msgid "Activate"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2757
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2759
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2800
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2802
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2908
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:2934
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:3158
+msgid "Plugin activation failed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgmpa/class-tgm-plugin-activation.php:3498
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. translators: 1: plugin name, 2: error message.
+#: inc/tgmpa/class-tgm-plugin-activation.php:3501
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgmpa/class-tgm-plugin-activation.php:3503
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:3507
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgmpa/class-tgm-plugin-activation.php:3509
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgmpa/class-tgm-plugin-activation.php:3509
+#: inc/tgmpa/class-tgm-plugin-activation.php:3517
+msgid "Show Details"
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgmpa/class-tgm-plugin-activation.php:3509
+#: inc/tgmpa/class-tgm-plugin-activation.php:3517
+msgid "Hide Details"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:3510
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgmpa/class-tgm-plugin-activation.php:3512
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:3515
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgmpa/class-tgm-plugin-activation.php:3517
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: inc/tgmpa/class-tgm-plugin-activation.php:3518
+msgid "All installations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgmpa/class-tgm-plugin-activation.php:3520
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. translators: %s: plugin name(s).
+#: inc/tgmpa/tgm-plugin-activation.php:88
+#, php-format
+msgid "Sorry, but you do not have the correct permissions to install the %s plugin. Contact the administrator of this site for help on getting the plugin installed."
+msgid_plural "Sorry, but you do not have the correct permissions to install the %s plugins. Contact the administrator of this site for help on getting the plugins installed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: plugin name(s).
+#: inc/tgmpa/tgm-plugin-activation.php:94
+#, php-format
+msgid "Sorry, but you do not have the correct permissions to activate the %s plugin. Contact the administrator of this site for help on getting the plugin activated."
+msgid_plural "Sorry, but you do not have the correct permissions to activate the %s plugins. Contact the administrator of this site for help on getting the plugins activated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: plugin name(s).
+#: inc/tgmpa/tgm-plugin-activation.php:98
+#, php-format
+msgid "Sorry, but you do not have the correct permissions to update the %s plugin. Contact the administrator of this site for help on getting the plugin updated."
+msgid_plural "Sorry, but you do not have the correct permissions to update the %s plugins. Contact the administrator of this site for help on getting the plugins updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: dashboard link.
+#: inc/tgmpa/tgm-plugin-activation.php:104
+#, php-format
+msgid "All plugins installed and activated successfully. %s"
+msgstr ""
+
+#: inc/widgets/widget-popular-posts.php:21
+msgid "Displays tabbed list of popular posts, recent posts & comments"
+msgstr ""
+
+#: inc/widgets/widget-popular-posts.php:31
+msgid "Dazzling Popular Posts Widget"
+msgstr ""
+
+#: inc/widgets/widget-popular-posts.php:79
+msgid "Popular"
+msgstr ""
+
+#: inc/widgets/widget-popular-posts.php:80
+msgid "Recent"
+msgstr ""
+
+#: inc/widgets/widget-popular-posts.php:81
+msgid "Comments"
+msgstr ""
+
+#: inc/widgets/widget-popular-posts.php:155
+msgid "Anonymous"
+msgstr ""
+
+#: inc/widgets/widget-popular-posts.php:155
+msgid "on"
+msgstr ""
+
+#: inc/widgets/widget-popular-posts.php:194
+msgid "Number of posts to show"
+msgstr ""
+
+#: inc/widgets/widget-social.php:17
+#: inc/widgets/widget-social.php:20
+msgid "Dazzling Social Widget"
+msgstr ""
+
+#: inc/widgets/widget-social.php:30
+#: inc/widgets/widget-social.php:73
+msgid "Follow us"
+msgstr ""
+
+#: inc/widgets/widget-social.php:77
+msgid "Title "
+msgstr ""
+
+#: inc/woo-setup.php:124
+msgid "Start shopping"
+msgstr ""
+
+#: inc/woo-setup.php:127
+msgid "View your shopping cart"
+msgstr ""
+
+#. translators: %d: number of items in the cart.
+#: inc/woo-setup.php:135
+#, php-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Template Name of the theme
+msgid "Full-width(no sidebar)"
+msgstr ""
+
+#. translators: %s: search query
+#: search.php:18
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: searchform.php:16
+msgctxt "label"
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:17
+msgid "Search..."
+msgstr ""
+
+#: searchform.php:19
+msgctxt "submit button"
+msgid "Search"
+msgstr ""
+
+#: sidebar-footer.php:18
+msgid "Footer widgets"
+msgstr ""
+
+#: sidebar-home.php:18
+msgid "Home page widgets"
+msgstr ""
+
+#: sidebar.php:24
+msgid "Meta"
+msgstr ""
