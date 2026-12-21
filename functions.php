@@ -512,3 +512,5 @@ if ( ! function_exists( 'of_get_option' ) ) :
 		return $default_value;
 	}
 endif;
+
+require get_parent_theme_file_path( 'inc/showcase.php' );

@@ -2,7 +2,7 @@
 
 Theme Name: Dazzling
 Theme URI: https://colorlib.com/wp/themes/dazzling/
-Version: 2.3.0
+Version: 2.3.1
 Requires at least: WP 5.2
 Tested up to: WP 7.1
 Requires PHP: 7.4
@@ -71,6 +71,9 @@ Theme documentation is available on https://colorlib.com/wp/support/dazzling
 /*========= Changelog =========*/
 
 == Changelog ==
+
+= 2.3.1 =
+* Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
 
 = 2.3.0 - 01.10.2026 =
 * Fixed WooCommerce's AJAX add to cart: every "Add to cart" button in the shop reloaded the page, because the theme rewrote the button's class names. The menu cart now updates as products are added, and two deprecation notices it logged on every page are gone.
