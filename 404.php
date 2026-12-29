@@ -43,7 +43,7 @@ get_header(); ?>
 						<?php
 						/* translators: %1$s: smiley */
 						$dazzling_archive_content = '<p>' . sprintf( esc_html__( 'Try looking in the monthly archives. %1$s', 'dazzling' ), convert_smilies( ':)' ) ) . '</p>';
-						the_widget( 'WP_Widget_Archives', 'dropdown=1', "after_title=</h2>$dazzling_archive_content" );
+						the_widget( 'WP_Widget_Archives', array( 'dropdown' => 1 ), array( 'after_title' => '</h2>' . $dazzling_archive_content ) );
 						?>
 
 						<?php the_widget( 'WP_Widget_Tag_Cloud' ); ?>

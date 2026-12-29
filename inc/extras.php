@@ -386,6 +386,7 @@ if ( ! function_exists( 'dazzling_featured_slider' ) ) :
 			return;
 		}
 
+		update_post_thumbnail_cache( $query );
 		echo '<div class="flexslider">';
 		echo '<ul class="slides">';
 
@@ -405,8 +406,9 @@ if ( ! function_exists( 'dazzling_featured_slider' ) ) :
 			if ( '' !== get_the_title() ) {
 				echo '<h2 class="entry-title">' . esc_html( get_the_title() ) . '</h2>';
 			}
-			if ( '' !== get_the_excerpt() ) {
-				echo '<div class="excerpt">' . esc_html( get_the_excerpt() ) . '</div>';
+			$excerpt = get_the_excerpt();
+			if ( '' !== $excerpt ) {
+				echo '<div class="excerpt">' . esc_html( $excerpt ) . '</div>';
 			}
 			echo '</a>';
 			echo '</div>';
